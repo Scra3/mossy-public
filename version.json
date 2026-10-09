@@ -1,6 +1,6 @@
 {
-  "version": "0.2.19",
-  "note": "Updates install themselves the moment it is safe: no break running, and Mossy not hidden.",
-  "note_fr": "Les mises à jour s'installent dès que c'est sans risque : pas de pause en cours, et Mossy pas masqué.",
+  "version": "0.2.20",
+  "note": "A pumpkin for Halloween, free and here to stay. It's in Settings, next to the others.",
+  "note_fr": "Un potiron pour Halloween, gratuit et là pour rester. Il est dans les réglages, à côté des autres.",
   "url": "https://heymossy.com/"
 }
