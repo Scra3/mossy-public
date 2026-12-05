@@ -1,6 +1,6 @@
 {
-  "version": "0.2.21",
-  "note": "Mossy now says hello once, the first time it opens, so we know how many people try it. Details on the privacy page.",
-  "note_fr": "Mossy dit bonjour une fois, à sa première ouverture, pour qu'on sache combien de gens l'essaient. Détails sur la page confidentialité.",
+  "version": "0.2.22",
+  "note": "A fir tree for Christmas, free and here to stay. It's in Settings, next to the others. Through December, the Dock icon dresses up too.",
+  "note_fr": "Un sapin pour Noël, gratuit et là pour rester. Il est dans les réglages, à côté des autres. Tout le mois de décembre, l'icône du Dock se déguise aussi.",
   "url": "https://heymossy.com/"
 }
